@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊商品视频分镜"
+  short_description: "从参考图片制作商品视频分镜、动作提示词、多语言字幕与配音稿"
+  default_prompt: "使用 $amazon-product-video-storyboard 根据我的素材制作商品视频分镜和提示词。"
